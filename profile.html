@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="profile-container">
+
+    <img src="https://i.pravatar.cc/150?img=12" class="profile-pic">
+
+    <h2 id="username">Aashi Singh</h2>
+    <p class="bio">🌸 Welcome to my social profile.</p>
+
+    <div class="stats">
+        <div>
+            <h3>12</h3>
+            <p>Posts</p>
+        </div>
+
+        <div>
+            <h3>340</h3>
+            <p>Followers</p>
+        </div>
+
+        <div>
+            <h3>180</h3>
+            <p>Following</p>
+        </div>
+    </div>
+
+    <button class="edit-btn">Edit Profile</button>
+
+    <br><br>
+
+    <a href="feed.html" class="back-btn">⬅ Back to Feed</a>
+
+</div>
+
+<script>
+
+document.getElementById("username").innerHTML=
+
+localStorage.getItem("username");
+
+</script>
+
+</body>
+
+</html>

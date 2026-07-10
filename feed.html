@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Social Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+
+        <a href="feed.html">🏠 Home</a>
+
+        <a href="profile.html">👤 Profile</a>
+
+        <a href="login.html">🚪 Logout</a>
+
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h1>Social Feed</h1>
+
+        <input type="text" id="username" placeholder="Your Name">
+
+        <textarea id="content" placeholder="What's on your mind?"></textarea>
+
+        <button onclick="createPost()">Post</button>
+
+        <hr>
+
+        <!-- All posts will appear here -->
+        <div id="posts"></div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
